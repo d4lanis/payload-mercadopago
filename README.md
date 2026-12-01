@@ -29,7 +29,7 @@ Only one-time Checkout Pro payments are supported. Subscriptions, Point/QR and m
 Install directly from GitHub:
 
 ```bash
-pnpm add github:d4lanis/payload-mercadopago#v0.1.0
+pnpm add github:d4lanis/payload-mercadopago#v0.1.1
 ```
 
 For local development inside another repository:
