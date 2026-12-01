@@ -1,0 +1,93 @@
+{
+  "name": "payload-mercadopago",
+  "version": "0.1.0",
+  "description": "Mercado Pago Checkout Pro plugin for Payload CMS: preferences, signed webhooks, refunds and payment reconciliation.",
+  "license": "MIT",
+  "author": "Daniel Alanis",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js",
+      "default": "./dist/types.js"
+    },
+    "./admin": {
+      "types": "./dist/admin/index.d.ts",
+      "import": "./dist/admin/index.js",
+      "default": "./dist/admin/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch --preserveWatchOutput",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "pnpm build"
+  },
+  "keywords": [
+    "payload",
+    "payloadcms",
+    "mercadopago",
+    "mercado-pago",
+    "payments",
+    "plugin",
+    "checkout-pro"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/d4lanis/payload-mercadopago.git"
+  },
+  "bugs": {
+    "url": "https://github.com/d4lanis/payload-mercadopago/issues"
+  },
+  "homepage": "https://github.com/d4lanis/payload-mercadopago#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mercadopago": "^3.6.2"
+  },
+  "peerDependencies": {
+    "@payloadcms/ui": "^3.94.0",
+    "payload": "^3.94.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@payloadcms/ui": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@payloadcms/ui": "3.94.2",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "^9.16.0",
+    "payload": "3.94.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.2.4"
+  }
+}
